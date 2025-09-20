@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ashish Gupta | Portfolio</title>
+
+  <!-- ✅ Google Site Verification -->
+  <meta name="google-site-verification" content="NvTx1-EH43raAppYKKZEhqm_G-unT-OtHPMgUBw778E" />
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Trusted Animation Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" defer></script>
+
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+  <script type="text/javascript" defer>
+    (function () {
+      emailjs.init("_7lLDHXOKtHnEIrIx");
+    })();
+  </script>
+</head>
+
+<body>
+  <canvas id="particles"></canvas>
+  <div class="aurora-layer"></div>
+
+  <header>
+    <nav>
+      <div class="logo"><span class="ashish">Ashish</span> <span class="gupta">Gupta</span></div>
+      <button class="nav-toggle"><span></span><span></span><span></span></button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#learning">Currently Learning</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <a href="assets/Ashish_FrontEnd.pdf" class="resume-btn" target="_blank">Resume</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero reveal" id="hero">
+    <div class="hero-overlay">
+      <div class="wavy-text">Ashish Gupta</div>
+      <div class="slide-in">
+        <span class="iam"></span>
+        <div class="dropping-texts">
+          <div>Front End</div>
+          <div>JavaScript</div>
+          <div>UI</div>
+          <div>ReactJs Developer!</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="about" class="reveal">
+    <h2>About Me</h2>
+    <p class="aurora-text">
+      Hey, I’m Ashish,
+
+      I love building clean and responsive user interfaces with React.js, JavaScript, HTML5, and CSS3. Over the past
+      couple of years, I’ve worked at [24]7.ai as a Technical Associate, currently at Accenture as a Process Associate,
+      and I also take up projects as a Freelance Front-End Developer on Fiverr.
+
+      These roles have helped me sharpen my problem-solving skills, communication, and attention to detail, while also
+      giving me the chance to understand how tech and business work together.
+
+      When I’m not coding, I’m usually learning new front-end tricks, experimenting with side projects, or looking for
+      ways to make applications more user-friendly.
+
+    </p>
+  </section>
+
+  <section id="experience" class="reveal">
+  <h2>Work Experience</h2>
+  
+  <div class="exp-card">
+    <img src="https://thumbnail.imgbin.com/2/18/22/accenture-logo-accenture-logo-MrCz3FPA_t.jpg"
+      alt="Accenture Logo" class="circular-logo">
+    <div class="exp-info">
+      <h3>Accenture</h3>
+      <p>Role: Process Associate</p>
+      <p>Duration: Sep 2025 – Present</p>
+      <p>Location: Bengaluru (Hybrid)</p>
+      <p>Skills: Business Management, Presentations, Analytical Skills, Content Moderation, JIRA, Communication, Team Collaborations</p>
+    </div>
+  </div>
+
+  <div class="exp-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiT5MuWbZPFmwLO-JVaVvMmvgEa2sLxqgVig&s"
+      alt="[24]7.ai Logo" class="circular-logo">
+    <div class="exp-info">
+      <h3>[24]7.ai</h3>
+      <p>Role: Technical Associate</p>
+      <p>Duration: Feb 2023 – Sep 2025</p>
+      <p>Location: Bengaluru (On-site)</p>
+      <p>Skills: JIRA, MS Excel, Communication, Client Interactions, Troubleshooting, Team Collaborations</p>
+    </div>
+  </div>
+</section>
+
+
+  <section id="skills" class="reveal">
+    <h2>Skills</h2>
+    <div class="grid">
+      <img src="https://img.icons8.com/color/96/000000/html-5--v1.png" alt="HTML">
+      <img src="https://img.icons8.com/color/96/000000/css3.png" alt="CSS">
+      <img src="https://img.icons8.com/color/96/000000/javascript.png" alt="JavaScript">
+      <img src="https://img.icons8.com/color/96/000000/react-native.png" alt="React.js">
+    </div>
+  </section>
+
+  <section id="learning" class="reveal">
+    <h2>Currently Learning</h2>
+    <div class="grid">
+      <img src="https://img.icons8.com/color/96/000000/typescript.png" alt="TypeScript">
+      <img src="https://img.icons8.com/color/96/000000/sql.png" alt="SQL">
+      <img src="https://img.icons8.com/color/96/000000/sass.png" alt="Sass">
+      <img src="https://img.icons8.com/color/96/000000/nodejs.png" alt="Node.js">
+    </div>
+  </section>
+
+  <section id="projects" class="reveal">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <img src="https://cdn.worldvectorlogo.com/logos/spotify-2.svg" alt="Spotify Clone">
+        <p>Spotify Clone — Created using HTML, CSS, JS, React.js</p>
+        <a href="https://github.com/Ashi82" class="btn" target="_blank">View on GitHub</a>
+      </div>
+      <div class="project-card">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Google_%22G%22_logo.svg/480px-Google_%22G%22_logo.svg.png"
+          alt="Google Search Page">
+        <p>Google Search Page — Created using HTML, CSS, JS</p>
+        <a href="https://github.com/Ashi82" class="btn" target="_blank">View on GitHub</a>
+      </div>
+      <div class="project-card">
+        <img src="https://img.icons8.com/ios-filled/100/000000/todo-list.png" alt="To-do List">
+        <p>To-do List — Created using HTML, CSS, JS</p>
+        <a href="https://github.com/Ashi82" class="btn" target="_blank">View on GitHub</a>
+      </div>
+      <div class="project-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLNvnbt5ScG3ttZ1u2Wo_pllGcj3UfTIpM4g&s"
+          alt="Netflix Home Page">
+        <p>Netflix Home Page — Created using HTML, CSS, JS</p>
+        <a href="https://github.com/Ashi82" class="btn" target="_blank">View on GitHub</a>
+      </div>
+      <div class="project-card">
+        <img src="https://vougenest.shelfmerch.com/themes/grocery/uploads/71_1731913199_UNLOCK%20(2).png"
+          alt="Apparel Website">
+        <p>Cloth Shopping Website — Created using HTML, CSS, JS</p>
+        <a href="https://github.com/Ashi82" class="btn" target="_blank">View on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="reveal">
+    <h2>Get in Touch</h2>
+    <p class="aurora-text" style="margin-bottom:28px;">
+      Feel free to reach out for collaborations or just a friendly hello!
+    </p>
+
+    <form id="contact-form" class="contact-form">
+      <input type="text" name="user_name" placeholder="Your Name" required pattern="[A-Za-z\s]{1,25}"
+        title="Name: letters only, max 25 characters">
+      <input type="email" name="user_email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" rows="5" maxlength="330" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+      <p id="form-status" style="margin-top:10px;"></p>
+    </form>
+  </section>
+
+  <footer class="reveal">
+    <div class="social-footer">
+      <a href="https://www.linkedin.com/in/ashish-gupta-8611461b1/" target="_blank"><img
+          src="https://img.icons8.com/color/48/000000/linkedin.png" alt="LinkedIn"></a>
+      <a href="https://github.com/Ashi82" target="_blank"><img
+          src="https://img.icons8.com/material-rounded/48/000000/github.png" alt="GitHub"></a>
+      <a href="https://stackoverflow.com/users/your-id" target="_blank"><img
+          src="https://img.icons8.com/color/48/000000/stackoverflow.png" alt="StackOverflow"></a>
+    </div>
+    <p class="footer-contact">📞 (821) 099 5282 | ✉ ashishkumargupta960@gmail.com | 📍 Bengaluru, IN</p>
+    <p class="copy">&copy; 2025 Ashish Gupta. All Rights Reserved.</p>
+  </footer>
+
+  <script src="index.js" defer></script>
+</body>
+
+</html>
